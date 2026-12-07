@@ -33,5 +33,6 @@ Full archive at https://thu-le.com/blog/
 ## Contact
 
 - [Website](https://thu-le.com)
+- [Photos](https://thu.photos)
 - [Bluesky](https://bsky.app/profile/thu-le.com)
 - [GitHub](https://github.com/le-thu)
