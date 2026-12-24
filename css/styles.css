@@ -165,11 +165,8 @@ blockquote {
 
 blockquote p {
     display: inline;
-    padding-inline: 0.15em;
     color: var(--color-display-85);
     background-image: linear-gradient(transparent 12%, var(--color-selection) 12%, var(--color-selection) 92%, transparent 92%);
-    -webkit-box-decoration-break: clone;
-    box-decoration-break: clone;
 }
 
 blockquote p:first-child::before {
